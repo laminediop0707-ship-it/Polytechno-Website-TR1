@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polytech_Website</title>
+<style>
+body{font-family:Arial;background:#f4f6f8;margin:0}
+header{background:#0d6efd;color:white;padding:20px;text-align:center}
+nav a{color:white;margin:10px;text-decoration:none;font-weight:bold}
+section{max-width:800px;margin:auto;padding:20px}
+.card{background:white;padding:15px;margin:10px;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
+input,button{width:100%;padding:8px;margin:5px 0;box-sizing:border-box}
+button{background:#0d6efd;color:white;border:none;cursor:pointer;font-weight:bold}
+button:hover{background:#094bb5}
+.error{color:red;font-weight:bold}
+.success{color:green;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<h1>Polytech_Website</h1>
+<nav>
+<a href="/">Accueil</a>
+<a href="/inscription">Inscription</a>
+<a href="/login">Connexion</a>
+<a href="/dashboard">Dashboard</a>
+</nav>
+</header>
+<section>{% block content %}{% endblock %}</section>
+</body>
+</html>

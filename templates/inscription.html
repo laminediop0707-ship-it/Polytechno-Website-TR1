@@ -1,0 +1,15 @@
+﻿{% extends 'base.html' %}
+
+{% block content %}
+<div class='card'>
+<h2>Inscription</h2>
+<form method='post'>
+<input name='nom' placeholder='Nom complet' required>
+<input name='email' type='email' placeholder='Adresse email' required>
+<input name='password' type='password' placeholder='Mot de passe' required>
+<button type='submit'>S'inscrire</button>
+</form>
+{% if error %}<p class='error'>{{ error }}</p>{% endif %}
+<p>Déjà inscrit? <a href='/login'>Se connecter</a></p>
+</div>
+{% endblock %}
